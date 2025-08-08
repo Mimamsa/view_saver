@@ -1,0 +1,13 @@
+# Homogenous matrix (camera to TCP), in case of eye-in-hand
+R_cam2tcp: [ 1.0000,  0.0010,  0.0012,
+            -0.0010,  1.0000, -0.0016,
+            -0.0010,  0.0016,  1.0000]
+
+t_cam2tcp: [-0.0326, -0.0888, -0.1404]
+
+# Homogenous matrix (camera to base), in case of eye-on-base
+R_cam2base: [ 1.0000,  0.0000,  0.0000,
+              0.0000,  1.0000,  0.0000,
+              0.0000,  0.0000,  1.0000]
+
+t_cam2base: [ 0.0000, 0.0000,  0.0000]
